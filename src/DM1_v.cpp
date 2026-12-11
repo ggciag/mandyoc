@@ -284,7 +284,7 @@ PetscErrorCode AssembleA_Veloc_2d(Mat A,Mat AG,DM veloc_da, DM temper_da){
 				
 				// >>> FIX FSSA
 				// (ported from geojobueno/mandyoc@bbaace4, branch sedimentation_parameter)
-				traction_bottom = theta	_FSSA*dt_calor_sec*rho_mean_bottom*dx_const;
+				traction_bottom = theta_FSSA*dt_calor_sec*rho_mean_bottom*dx_const;
 				//<<< FIX FSSA
 
 				Ke_veloc_final[1*9] += traction_bottom;
